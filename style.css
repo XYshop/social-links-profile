@@ -1,0 +1,123 @@
+@font-face {
+	font-family: "Inter";
+	src: url("./assets/fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
+	font-weight: 400 600 700;
+	font-style: normal;
+}
+
+/*@font-face {
+	font-family: "Inter";
+	src: url("./assets/fonts/static/Inter-SemiBold.ttf") format("ttf");
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Inter";
+	src: url("./assets/fonts/static/Inter-Bold.ttf") format("ttf");
+	font-weight: 700;
+	font-style: normal;
+}*/
+
+:root {
+	--Green: hsl(75, 94%, 57%);
+	--White: hsl(0, 0%, 100%);
+	--Grey-700: hsl(0, 0%, 20%);
+	--Grey-800: hsl(0, 0%, 12%);
+	--Grey-900: hsl(0, 0%, 8%);
+
+	--font-paragraph: 0.75rem;
+
+	--width-mobile: 375px;
+	--width-destkop: 1440px;
+}
+
+*,
+*::after,
+*::before {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Inter", sans-serif;
+	margin: 0;
+	background-color: var(--Grey-900);
+	display: grid;
+	min-height: 100vh;
+	place-items: center;
+}
+
+.social-lins-profile {
+	width: var(--width-mobile);
+	display: flex;
+	flex-direction: column;
+	background-color: var(--Grey-800);
+	justify-content: center;
+	align-items: center;
+	padding: 1rem;
+	border-radius: 0.5rem;
+}
+
+@media (min-width: 768px) {
+	.social-lins-profile {
+		padding: 2.5rem;
+	}
+}
+
+img {
+	width: 5.625rem;
+	border-radius: 50%;
+}
+
+.name {
+	color: var(--White);
+	/*font-weight: 600;*/
+	margin-top: 2rem;
+	font-size: 1.5rem;
+	/*font-weight: 600;*/
+}
+
+.position {
+	color: var(--Green);
+	/*font-weight: 600;*/
+	margin-top: 0.5rem;
+	font-size: var(--font-paragraph);
+	font-weight: 600;
+}
+
+.des {
+	color: var(--White);
+	margin-top: 1.75rem;
+	font-size: var(--font-paragraph);
+	opacity: 0.8;
+}
+
+.social-links {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1rem;
+	width: 100%;
+	margin-top: 1.625rem;
+}
+
+.social-link {
+	background-color: var(--Grey-700);
+	font-weight: 700;
+	color: var(--White);
+	width: 100%;
+	border: none;
+	padding: 0;
+	border-radius: 0.5rem;
+	height: 2.75rem;
+	line-height: 2.75rem;
+	cursor: pointer;
+	transition:
+		background-color 0.2s ease-in,
+		color 0.2s ease-in;
+}
+
+.social-link:hover {
+	background-color: var(--Green);
+	color: var(--Grey-900);
+}

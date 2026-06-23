@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Social links profile</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="social-lins-profile"></div>
+  </body>
+
+  <script>
+    const user = {
+      imgUrl: "./assets/images/avatar-jessica.jpeg",
+      name: "Jessica Randall",
+      position: "London, United Kingdom",
+      des: '"Front-end developer and avid reader."',
+      links: ["Github", "Fronted Mentor", "LinkedIn", "Twitter", "Instagram"],
+    };
+
+    const el = document.querySelector(".social-lins-profile");
+
+    const generateLinksLoop = (links) =>
+      links
+        .map((link) => `<button class="social-link">${link}</button>`)
+        .join("");
+
+    el.innerHTML = `
+      <img src="${user.imgUrl}" alt="" />
+      <div class="name">${user.name}</div>
+      <div class="position">${user.position}</div>
+      <div class="des">${user.des}</div>
+      <div class="social-links">${generateLinksLoop(user.links)}</div>
+      `;
+  </script>
+</html>
